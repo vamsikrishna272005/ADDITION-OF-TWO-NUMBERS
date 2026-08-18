@@ -5,6 +5,7 @@
 To develop an Android application for the addition of two numbers by accepting two input values from the user and displaying their summation result in a text box.
 
 # ALGORITHM
+```
 Start the application.
 Create two input fields to get the first number and second number from the user.
 Create an ADD button to perform the addition.
@@ -15,7 +16,7 @@ Sum = Number 1 + Number 2
 Display the calculated sum in the Result text box.
 Display the result using a Toast message.
 Stop the application.
-
+```
 # Developed By:
 ```
 Name: Vamsi Krishna G
